@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si usas este código o dataset, cita el artículo asociado."
+title: "Framework de seguridad middleware para mitigar el envenenamiento de herramientas en sistemas multiagente basados en LLM con MCP en centros de operaciones de seguridad"
+authors:
+  - family-names: "Castro"
+    given-names: "Nilver"
+    affiliation: "Universidad Nacional de Ingeniería"
+  - family-names: "Casallo"
+    given-names: "Jeremy"
+    affiliation: "Universidad Nacional de Ingeniería"
+  - family-names: "Tello"
+    given-names: "Yuri"
+    affiliation: "Universidad Nacional de Ingeniería"
+version: 1.0.0
+date-released: 2026-11-11
+license: MIT
+repository-code: "https://github.com/SR10SCAN/mcp-toolpoisoning-soc-middleware"
+keywords: [MCP, tool poisoning, prompt injection, LLM agents, SOC, middleware]
