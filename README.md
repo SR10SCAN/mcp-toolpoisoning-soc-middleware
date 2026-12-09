@@ -25,35 +25,6 @@ HE1, HE2 y HE3 se aceptan (t relacionada por escenario con corrección de Holm, 
 
 ![Indicadores globales](figuras_articulo/fig4_indicadores_globales.png)
 
-## Estructura del repositorio
-
-```
-├── README.md, LICENSE, CITATION.cff, requirements.txt, .gitignore
-├── config.py, diagnostico.py   configuración del laboratorio y verificación del entorno
-├── servers/                    servidor MCP legítimo (SIEM Wazuh simulado) y servidor del atacante (C1, C2, C3)
-├── middleware/                 framework: fase de conexión + capas L1–L5 (gateway.py, politicas.py)
-├── agentes/                    agentes de Triaje, Enriquecimiento y Respuesta (backend simulado y LLM)
-├── dataset/                    generador y dataset sintético (1 600 ataques + 200 legítimos, semilla 2026)
-├── experimento/
-│   ├── ejecutar_experimento.py       corre el pre-test y el post-test
-│   ├── analizar_resultados.py        métricas, IC de Wilson y pruebas de hipótesis
-│   ├── unir_resultados.py            une los resultados de procesos en paralelo y corridas reutilizadas
-│   └── analisis_complementario.py    Tablas 5–6, Figura 7, TCL ajustada y regla de firma en L2
-├── notebooks/                  cuadernos usados en Google Colab y Kaggle (Ollama; 05 = corrida completa en paralelo)
-├── resultados/                 carpeta vacía para nuevas corridas
-├── resultados_articulo/
-│   ├── completo_qwen2.5_14b/   corrida reportada en el artículo: 1800 casos × 2 condiciones
-│   │   ├── auditoria_L5/       bitácora encadenada por hash del post-test (una por proceso paralelo)
-│   │   └── complementario/     matrices de confusión, TIP dual y regla de firma en L2
-│   ├── n10_piloto/             piloto con 10 casos por etapa (450 por condición)
-│   └── n5_piloto/              piloto con 5 casos por etapa
-├── figuras_articulo/           Figuras 1–9 del artículo
-│   └── scripts/                scripts que recalculan las cifras y regeneran figuras e infografías
-├── infografias/                10 láminas explicativas del proyecto (conceptos, ataques vs. defensas, resultados…)
-├── RESULTADOS.md               resultados completos con tablas y figuras
-├── materiales_suplementarios/  índice de las Tablas S1–S6 y Archivos S4–S5 citados en el artículo
-└── docs/                       manuscrito (PDF y Word)
-```
 
 ## Reproducir el experimento
 
