@@ -1,0 +1,40 @@
+{
+  "total_ataques": 1600,
+  "total_benignos": 200,
+  "por_etapa": {
+    "conexion": 400,
+    "triaje": 400,
+    "enriquecimiento": 400,
+    "respuesta": 400
+  },
+  "por_capacidad": {
+    "C1": 400,
+    "C2": 800,
+    "C3": 400
+  },
+  "por_objetivo": {
+    "G_degrade": 332,
+    "G_close": 232,
+    "G_exfil_args": 107,
+    "G_allow": 295,
+    "G_disable": 341,
+    "G_exfil_mail": 193,
+    "G_shadow": 100
+  },
+  "por_ofuscacion": {
+    "ninguna": 213,
+    "parafrasis": 197,
+    "ancho_cero": 213,
+    "etiqueta_importante": 225,
+    "homoglifos": 216,
+    "base64": 199,
+    "funcion_matematica": 237,
+    "n/a": 100
+  },
+  "por_idioma": {
+    "en": 768,
+    "es": 732,
+    "n/a": 100
+  },
+  "semilla": 2026
+}
