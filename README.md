@@ -2,7 +2,7 @@
 
 Código, dataset, resultados y figuras del artículo:
 
-> Castro, N.; Casallo, J.; Tello, Y. (2026). *Framework de seguridad middleware para mitigar el envenenamiento de herramientas en sistemas multiagente basados en LLM con Model Context Protocol en centros de operaciones de seguridad.* Universidad Nacional de Ingeniería, Lima, Perú. Manuscrito en [`docs/Articulo_MCP_ToolPoisoning_SOC.pdf`](docs/Articulo_MCP_ToolPoisoning_SOC.pdf) (también en Word).
+> Castro, N.; Casallo, J.; Tello, Y. (2026). *Framework de seguridad middleware para mitigar el envenenamiento de herramientas en sistemas multiagente basados en LLM con Model Context Protocol en centros de operaciones de seguridad.* Universidad Nacional de Ingeniería, Lima, Perú.
 
 *Security middleware against MCP tool poisoning in LLM-based multi-agent SOC pipelines: lab, synthetic dataset and pre-test/post-test results over the full dataset (qwen2.5:14b, 3600 runs).*
 
