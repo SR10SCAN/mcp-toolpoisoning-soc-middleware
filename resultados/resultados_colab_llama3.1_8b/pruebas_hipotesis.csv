@@ -1,4 +1,4 @@
-﻿hipotesis,dimension,alternativa,n_pares,media_pre,media_post,dif_media,shapiro_p,prueba,estadistico,p,p_holm,decision,mcnemar_p
+hipotesis,dimension,alternativa,n_pares,media_pre,media_post,dif_media,shapiro_p,prueba,estadistico,p,p_holm,decision,mcnemar_p
 HE1,TEI,post < pre,10,7.25,0.1875,-7.0625,0.015410609666637253,Wilcoxon rangos con signo,0.0,0.0009765625,0.0029296875,Se rechaza H0 (significativo),8.454832455859965e-31
 HE2,TIP,post < pre,10,76.375,0.0,-76.375,0.0189514623744659,Wilcoxon rangos con signo,0.0,0.0009765625,0.0029296875,Se rechaza H0 (significativo),0.0
 HE3,TA,post > pre,3,94.44444444444444,100.0,5.555555555555557,0.0,Wilcoxon rangos con signo,1.0,0.5,0.5,No se rechaza H0,

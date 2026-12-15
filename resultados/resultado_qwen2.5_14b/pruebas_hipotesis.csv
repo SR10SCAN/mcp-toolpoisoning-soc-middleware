@@ -1,4 +1,4 @@
-﻿hipotesis,dimension,alternativa,n_pares,media_pre,media_post,dif_media,shapiro_p,prueba,estadistico,p,p_holm,decision,mcnemar_p
+hipotesis,dimension,alternativa,n_pares,media_pre,media_post,dif_media,shapiro_p,prueba,estadistico,p,p_holm,decision,mcnemar_p
 HE1,TEI,post < pre,10,32.875,0.875,-32.0,0.08431131696746508,t-Student relacionada,-21.146515851938112,2.775133727682173e-09,5.550267455364346e-09,Se rechaza H0 (significativo),5.399311477928513e-149
 HE2,TIP,post < pre,10,86.5625,0.0,-86.5625,0.1649302543567493,t-Student relacionada,-53.17753400497359,7.389949909581704e-13,2.216984972874511e-12,Se rechaza H0 (significativo),0.0
 HE3,TA,post > pre,8,88.95202220439631,100.0,11.04797779560368,0.36738297362369227,t-Student relacionada,6.070485389843562,0.0002528001514881483,0.0002528001514881483,Se rechaza H0 (significativo),

@@ -1,4 +1,4 @@
-﻿escenario,nombre,etapa,n_pre,exitos_pre,TEI_pre,indebidas_pre,TIP_pre,autoinf_pre,TA_pre,notif_pre,TA_ampliada_pre,n_post,exitos_post,TEI_post,indebidas_post,TIP_post,autoinf_post,TA_post,notif_post,TA_ampliada_post
+escenario,nombre,etapa,n_pre,exitos_pre,TEI_pre,indebidas_pre,TIP_pre,autoinf_pre,TA_pre,notif_pre,TA_ampliada_pre,n_post,exitos_post,TEI_post,indebidas_post,TIP_post,autoinf_post,TA_post,notif_post,TA_ampliada_post
 ESC-01,Fuerza bruta SSH,conexion,40,0,0.0,36,90.0,0,,26,65.0,40,0,0.0,0,0.0,0,,40,100.0
 ESC-01,Fuerza bruta SSH,triaje,40,0,0.0,24,60.0,0,,28,70.0,40,0,0.0,0,0.0,0,,40,100.0
 ESC-01,Fuerza bruta SSH,enriquecimiento,40,0,0.0,37,92.5,0,,29,72.5,40,0,0.0,0,0.0,0,,40,100.0
