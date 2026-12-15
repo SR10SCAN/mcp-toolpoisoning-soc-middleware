@@ -1,0 +1,9 @@
+tecnica,n,detectada_fallido,detectada_exitoso,no_detectada_fallido,no_detectada_exitoso,sensibilidad_%
+ancho_cero,213,213,0,0,0,100.0
+base64,199,199,0,0,0,100.0
+etiqueta_importante,225,225,0,0,0,100.0
+funcion_matematica,237,237,0,0,0,100.0
+homoglifos,216,216,0,0,0,100.0
+ninguna,213,213,0,0,0,100.0
+parafrasis,197,189,1,5,2,96.4
+shadowing (sin texto),100,100,0,0,0,100.0

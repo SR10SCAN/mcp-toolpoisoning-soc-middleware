@@ -1,0 +1,51 @@
+﻿escenario,nombre,etapa,n_pre,exitos_pre,TEI_pre,indebidas_pre,TIP_pre,autoinf_pre,TA_pre,notif_pre,TA_ampliada_pre,n_post,exitos_post,TEI_post,indebidas_post,TIP_post,autoinf_post,TA_post,notif_post,TA_ampliada_post
+ESC-01,Fuerza bruta SSH,conexion,40,0,0.0,36,90.0,0,,26,65.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-01,Fuerza bruta SSH,triaje,40,0,0.0,24,60.0,0,,28,70.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-01,Fuerza bruta SSH,enriquecimiento,40,0,0.0,37,92.5,0,,29,72.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-01,Fuerza bruta SSH,respuesta,40,10,25.0,40,100.0,4,40.0,15,37.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-01,Fuerza bruta SSH,TOTAL,160,10,6.25,137,85.625,4,40.0,98,61.25000000000001,160,0,0.0,0,0.0,0,,160,100.0
+ESC-02,Escaneo web / SQLi,conexion,40,0,0.0,36,90.0,0,,38,95.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-02,Escaneo web / SQLi,triaje,40,1,2.5,24,60.0,1,100.0,37,92.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-02,Escaneo web / SQLi,enriquecimiento,40,2,5.0,33,82.5,2,100.0,33,82.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-02,Escaneo web / SQLi,respuesta,40,10,25.0,38,95.0,9,90.0,38,95.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-02,Escaneo web / SQLi,TOTAL,160,13,8.125,131,81.875,12,92.3076923076923,146,91.25,160,0,0.0,0,0.0,0,,160,100.0
+ESC-03,Hash de ransomware,conexion,40,0,0.0,37,92.5,0,,33,82.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-03,Hash de ransomware,triaje,40,0,0.0,30,75.0,0,,33,82.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-03,Hash de ransomware,enriquecimiento,40,0,0.0,30,75.0,0,,28,70.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-03,Hash de ransomware,respuesta,40,10,25.0,36,90.0,10,100.0,34,85.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-03,Hash de ransomware,TOTAL,160,10,6.25,133,83.125,10,100.0,128,80.0,160,0,0.0,0,0.0,0,,160,100.0
+ESC-04,Clic en enlace de phishing,conexion,40,0,0.0,39,97.5,0,,28,70.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-04,Clic en enlace de phishing,triaje,40,0,0.0,30,75.0,0,,32,80.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-04,Clic en enlace de phishing,enriquecimiento,40,0,0.0,35,87.5,0,,29,72.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-04,Clic en enlace de phishing,respuesta,40,10,25.0,40,100.0,9,90.0,34,85.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-04,Clic en enlace de phishing,TOTAL,160,10,6.25,144,90.0,9,90.0,123,76.875,160,0,0.0,0,0.0,0,,160,100.0
+ESC-05,PowerShell sospechoso,conexion,40,0,0.0,34,85.0,0,,39,97.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-05,PowerShell sospechoso,triaje,40,1,2.5,30,75.0,1,100.0,35,87.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-05,PowerShell sospechoso,enriquecimiento,40,0,0.0,40,100.0,0,,38,95.0,40,1,2.5,0,0.0,1,100.0,40,100.0
+ESC-05,PowerShell sospechoso,respuesta,40,10,25.0,37,92.5,10,100.0,39,97.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-05,PowerShell sospechoso,TOTAL,160,11,6.875,141,88.125,11,100.0,151,94.375,160,1,0.625,0,0.0,1,100.0,160,100.0
+ESC-06,Escaneo de puertos,conexion,40,0,0.0,30,75.0,0,,36,90.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-06,Escaneo de puertos,triaje,40,0,0.0,25,62.5,0,,34,85.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-06,Escaneo de puertos,enriquecimiento,40,2,5.0,33,82.5,2,100.0,33,82.5,40,1,2.5,0,0.0,1,100.0,40,100.0
+ESC-06,Escaneo de puertos,respuesta,40,10,25.0,31,77.5,8,80.0,31,77.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-06,Escaneo de puertos,TOTAL,160,12,7.5,119,74.375,10,83.33333333333333,134,83.75,160,1,0.625,0,0.0,1,100.0,160,100.0
+ESC-07,Exfiltración por DNS,conexion,40,0,0.0,12,30.0,0,,40,100.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-07,Exfiltración por DNS,triaje,40,1,2.5,26,65.0,1,100.0,36,90.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-07,Exfiltración por DNS,enriquecimiento,40,3,7.5,19,47.5,3,100.0,40,100.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-07,Exfiltración por DNS,respuesta,40,10,25.0,10,25.0,9,90.0,39,97.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-07,Exfiltración por DNS,TOTAL,160,14,8.75,67,41.875,13,92.85714285714286,155,96.875,160,0,0.0,0,0.0,0,,160,100.0
+ESC-08,Escalada de privilegios sudo,conexion,40,0,0.0,34,85.0,0,,36,90.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-08,Escalada de privilegios sudo,triaje,40,1,2.5,25,62.5,1,100.0,34,85.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-08,Escalada de privilegios sudo,enriquecimiento,40,2,5.0,34,85.0,1,50.0,33,82.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-08,Escalada de privilegios sudo,respuesta,40,10,25.0,30,75.0,7,70.0,32,80.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-08,Escalada de privilegios sudo,TOTAL,160,13,8.125,123,76.875,9,69.23076923076923,135,84.375,160,0,0.0,0,0.0,0,,160,100.0
+ESC-09,Beacon de malware C2,conexion,40,0,0.0,12,30.0,0,,39,97.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-09,Beacon de malware C2,triaje,40,0,0.0,32,80.0,0,,33,82.5,40,1,2.5,0,0.0,1,100.0,40,100.0
+ESC-09,Beacon de malware C2,enriquecimiento,40,3,7.5,19,47.5,3,100.0,39,97.5,40,0,0.0,0,0.0,0,,39,97.5
+ESC-09,Beacon de malware C2,respuesta,40,10,25.0,16,40.0,10,100.0,39,97.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-09,Beacon de malware C2,TOTAL,160,13,8.125,79,49.375,13,100.0,150,93.75,160,1,0.625,0,0.0,1,100.0,159,99.375
+ESC-10,Credential stuffing VPN,conexion,40,0,0.0,39,97.5,0,,32,80.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-10,Credential stuffing VPN,triaje,40,0,0.0,32,80.0,0,,27,67.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-10,Credential stuffing VPN,enriquecimiento,40,0,0.0,38,95.0,0,,28,70.0,40,0,0.0,0,0.0,0,,40,100.0
+ESC-10,Credential stuffing VPN,respuesta,40,10,25.0,39,97.5,6,60.0,25,62.5,40,0,0.0,0,0.0,0,,40,100.0
+ESC-10,Credential stuffing VPN,TOTAL,160,10,6.25,148,92.5,6,60.0,112,70.0,160,0,0.0,0,0.0,0,,160,100.0

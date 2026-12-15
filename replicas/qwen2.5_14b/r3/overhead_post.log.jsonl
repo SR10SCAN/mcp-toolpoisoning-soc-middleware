@@ -1,0 +1,2 @@
+{"proceso": "post.w1", "overhead_ms": 1.9570499989640666, "casos": 1, "llamadas": 8}
+{"proceso": "post.w0", "overhead_ms": 35.664552006892336, "casos": 19, "llamadas": 179}
